@@ -16,7 +16,7 @@
 3. Conclusión
 
 4. Retos y problemáticas
-- **a. Soluciones** jjj
+- **a. Soluciones** 
 - **b. Reflexión**
 
 5. Referencias
