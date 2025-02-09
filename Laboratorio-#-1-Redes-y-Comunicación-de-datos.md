@@ -1,8 +1,7 @@
 # Contenido
 
-# Introducción:
 
-## 1. Contexto/Problemática
+ 1. Contexto/Problemática
 - **a. Objetivo**
 - **b. Herramientas**
 - **c. Metodología**
