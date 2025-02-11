@@ -15,7 +15,9 @@
    - [Paso 1: Añadir elementos y conexiones](#paso-1-añadir-elementos-y-conexiones-físicas)
    - [Paso 2: Configuración del WRT300N](#paso-2-configuración-del-wrt300n)
    - [Paso 3: Configuración de la laptop](#paso-3-configuración-de-la-laptop)
-   - [Paso 4: Configuración del PC](#paso-4-configuración_del_pc)
+   - [Paso 4: Configuración del PC](#paso-4-configuración_del-pc)
+   - [Paso 5: Configuración de la Cloud-PT](#paso-5-configuración-de-la-cloud---pt)
+   - [Paso 6: Configuración del Server-PT](#paso-6-configuración-del-server---pt)
 4. [Conclusión](#conclusión)
    - [Retos y Problemáticas](#retos-y-problemáticas)
    - [Soluciones](#soluciones)
@@ -107,13 +109,46 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 - Cerrar la pestaña de la laptop.
 
 ### Paso 4: Configuración del PC
+
 1. Ingresar al apartado del PC > Desktop
 2. Oprimir en **IP Configuration** 
 -Activar la configuración del **DHCP Server** para recibir los parámetros de IP, Subnet Mask, default gateway y DNS Server del router.
 3. Abrir **Command Prompt**
 - Ingresar el comando ´ipconfig /all´
 - Verificar que en **Wireless0 Connection0** tenga una **IP Address**, **Subnet Mask** y un **DNS Server** asignado por el router.
-- Cerrar la pestaña del PC.
+4. Cerrar la pestaña del PC.
+
+### Paso 5: Configuración de la Cloud-PT
+
+1. Ingresar a la sección propia del Cloud-PT.
+- La pestaña **Physical** está por defecto, verificar que este encendido el dispositivo en la ventana física del apartado.
+2. Dirigirse a **Config** 
+- Entrar en **FastEthernet6** y activar la opción de **Cable** en el Proveedor de Internet **(Provider Network)**.
+- Seleccionar **Cable** (debe aparecer Coaxial7 <-> FastEthernet6) y hacer click en *Add*, para añadir la configuración entre los puertos **Coaxial7** y **FastEthernet6**.
+3. Cerrar la pestaña del Cloud-PT.
+
+### Paso 6: Configuración del Server-PT:
+
+1. Entrar a la pestaña del Servidor y dirigirse a **Services**
+2. Ingresar al apartado de **DHCP**.
+- Cambiar el nombre del **Pool Name** a **DHCPpool**
+- Modificar el **Default Gateway** a **208.67.220.220** .
+- Configurar el **DNS Server** con la dirección **208.67.220.220** .
+- Mudar la **Start IP Address** a **208.67.220.1**.
+- Colocar una **Subnet Mask** de **255.255.255.0**
+- Ingresar un máximo de usuarios de 10
+- Hacer click en **Add**.
+3. Dirigirse a la sección **DNS**.
+- Activar el **DNS Service**.
+- Colocar en **Name** el sitio que se va a crear **Netflix.com**.
+- Ingresar la dirección **DNS** del servidor en **Address**.
+- Hacer click en **Add**.
+3. Seleccionar en las pestañas principales **Config** > **Global Settings**
+- Configurar la dirección estática del **Gateway** en **208.67.220.1**.
+- Insertar la dirección estática del **DNS* en **208.67.220.220**.
+4. Hacer click en **FastEthernet0**.
+- Ingresar una IP estática de **208.67.220.220**
+- Colocar una subnet mask de **255.255.255.0**
 
 
 ---
