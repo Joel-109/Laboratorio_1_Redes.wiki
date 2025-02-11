@@ -12,7 +12,7 @@
    - [Arquitecturas y Servicios](#arquitecturas-y-servicios)
    - [Protocolos y Modelos](#protocolos-y-modelos)
 3. [Simulación](#simulación)
-   - [Paso 1: Añadir elementos y conexiones](#añadir_elementos_y_conexiones)
+   - [Paso 1: Añadir elementos y conexiones](#paso-1-añadir-elementos-y-conexiones-físicas)
 4. [Conclusión](#conclusión)
    - [Retos y Problemáticas](#retos-y-problemáticas)
    - [Soluciones](#soluciones)
@@ -54,7 +54,28 @@ Descripción de los protocolos de comunicación y modelos de referencia.
 ## 💻 Simulación
 Detalles sobre las simulaciones realizadas y los resultados obtenidos.
 
-### 🛠 Paso 1: Añadir elementos y conexiones
+### 🛠 Paso 1: Añadir elementos y conexiones físicas
+
+En esta etapa, se arrastraron los elementos requeridos del Workspace hacia el tablero lógico.
+
+- **PC**: End Devices > End Devices > PC
+- **Laptop**: End Devices > End Devices > Laptop
+- **Smartphone**: End Devices > End Devices > Smartphone
+- **Server-PT**: End Devices > End Devices > Server-PT
+- **Cable Mode**: Network Devices > WAN Simulation > Cable Modem
+- **PT-Cloud**: Network Devices > WAN Simulation > PT-Cloud
+- **WRT300N**: Network Devices > Wireless Devices > WRT300N
+
+Luego, se realizaron las siguientes conexiones físicas, mediante el apartado de **Connections**:
+- PC <-> WRT300N, conectando con un **Cooper Straigth-Through Cable** el puerto **FastEthernet0** del PC con el **Ethernet1** del WRT300N.
+- WRT300N <-> Server-PT, relacionando con un **Cooper Straigth-Through Cable** la interfaz de internet del **WRT300N** con el **Port1** del Cable Modem.
+- Cable Modem <-> Cloud-PT, vínculando con un **Coaxial Cable** el **Port0** del Cable Modem al **Coaxial7** del Cloud-PT.
+- Cloud-PT <-> Server-PT, conectando con un **Cooper Straigth-Through Cable** el **Ethernet6** del Cloud-PT con el **FastEthernet0** del Server-PT.
+
+
+
+
+
 ---
 
 ## 🧠 Conclusión
