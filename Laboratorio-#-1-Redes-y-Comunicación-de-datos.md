@@ -54,7 +54,7 @@ Descripción de los protocolos de comunicación y modelos de referencia.
 ## 💻 Simulación
 Detalles sobre las simulaciones realizadas y los resultados obtenidos.
 
-### Paso 1: Añadir elementos y conexiones
+### 🛠 Paso 1: Añadir elementos y conexiones
 ---
 
 ## 🧠 Conclusión
