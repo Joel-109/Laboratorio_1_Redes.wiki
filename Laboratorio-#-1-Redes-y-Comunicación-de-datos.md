@@ -13,9 +13,9 @@
    - [Protocolos y Modelos](#protocolos-y-modelos)
 3. [Simulación](#simulación)
    - [Paso 1: Añadir elementos y conexiones](#paso-1-añadir-elementos-y-conexiones-físicas)
-   - [Paso 2: Configuración del WRT300N](#configuración-del-wrt300n)
-   - [Paso 3: Configuración de la laptop](#configuración-de-la-laptop)
-   - [Paso 4: Configuración del PC](#configuración_del_pc)
+   - [Paso 2: Configuración del WRT300N](#paso-2-configuración-del-wrt300n)
+   - [Paso 3: Configuración de la laptop](#paso-3-configuración-de-la-laptop)
+   - [Paso 4: Configuración del PC](#paso-4-configuración_del_pc)
 4. [Conclusión](#conclusión)
    - [Retos y Problemáticas](#retos-y-problemáticas)
    - [Soluciones](#soluciones)
@@ -77,7 +77,7 @@ Luego, se realizaron las siguientes conexiones físicas, mediante el apartado de
 
 Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-> WRT300N no se describen en este apartado, debido a que tendrán una configuración inálambrica, que se tomará en una sección posterior.
 
-## Configuración del WRT300N
+### Paso 2: Configuración del WRT300N
 1. Dirigirse al WRT300N > **GUI** (Guided User Interface)
 2. En la **GUI**, seleccionar la pestaña **Setup** 
 - Verificar que **DHCP Server** este activado, aumentar el máximo número de usuarios a 10.
@@ -89,7 +89,7 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 - Guardar cambios en **Save settings**.
 
 
-## Configuración de la Laptop
+### Paso 3: Configuración de la Laptop
 
 1. Hacer click en la Laptop 
 2. Ingresar al apartado de **Physical**
@@ -106,7 +106,7 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 - Verificar que en **Wireless0 Connection0** tenga una **IP Address**, **Subnet Mask** y un **DNS Server** asignado por el router.
 - Cerrar la pestaña de la laptop.
 
-## Configuración del PC
+### Paso 4: Configuración del PC
 1. Ingresar al apartado del PC > Desktop
 2. Oprimir en **IP Configuration** 
 -Activar la configuración del **DHCP Server** para recibir los parámetros de IP, Subnet Mask, default gateway y DNS Server del router.
