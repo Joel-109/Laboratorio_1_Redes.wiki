@@ -13,6 +13,8 @@
    - [Protocolos y Modelos](#protocolos-y-modelos)
 3. [Simulación](#simulación)
    - [Paso 1: Añadir elementos y conexiones](#paso-1-añadir-elementos-y-conexiones-físicas)
+   - [Paso 2: Configuración del WRT300N](#configuración_del_wrt300n)
+   - [Paso 3: Configuración del PC](#configuración_del_pc)
 4. [Conclusión](#conclusión)
    - [Retos y Problemáticas](#retos-y-problemáticas)
    - [Soluciones](#soluciones)
@@ -72,8 +74,19 @@ Luego, se realizaron las siguientes conexiones físicas, mediante el apartado de
 - Cable Modem <-> Cloud-PT, vínculando con un **Coaxial Cable** el **Port0** del Cable Modem al **Coaxial7** del Cloud-PT.
 - Cloud-PT <-> Server-PT, conectando con un **Cooper Straigth-Through Cable** el **Ethernet6** del Cloud-PT con el **FastEthernet0** del Server-PT.
 
+## Configuración del WRT300N
+1. Dirigirse al WRT300N > GUI (Guided User Interface)
+2. En la **GUI**, seleccionar la pestaña **Setup** 
+- Verificar que DHCP Server este Activado, aumentar el máximo número de usuarios a 10.
+- Configurar la **Static DNS 1** con la dirección 208.67.220.220 .
+- Guardar cambios en **Save settings**.
+2. En la GUI, hacer click en **Wireless**
+- Cambiar el **Network Name (SSID)** a HomeNetwork.
+- Guardar cambios en **Save settings**.
 
 
+
+## Configuración del PC
 
 
 ---
