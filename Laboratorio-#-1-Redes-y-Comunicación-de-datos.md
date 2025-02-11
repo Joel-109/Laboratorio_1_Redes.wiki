@@ -12,7 +12,7 @@
    - [Arquitecturas y Servicios](#arquitecturas-y-servicios)
    - [Protocolos y Modelos](#protocolos-y-modelos)
 3. [Simulación](#simulación)
-   - [Paso 1: Añadir elementos y conexiones](#elementos_y_conexiones)
+   - [Paso 1: Añadir elementos y conexiones](#añadir_elementos_y_conexiones)
 4. [Conclusión](#conclusión)
    - [Retos y Problemáticas](#retos-y-problemáticas)
    - [Soluciones](#soluciones)
@@ -54,6 +54,7 @@ Descripción de los protocolos de comunicación y modelos de referencia.
 ## 💻 Simulación
 Detalles sobre las simulaciones realizadas y los resultados obtenidos.
 
+### Paso 1: Añadir elementos y conexiones
 ---
 
 ## 🧠 Conclusión
