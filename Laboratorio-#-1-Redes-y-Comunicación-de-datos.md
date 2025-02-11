@@ -18,6 +18,7 @@
    - [Paso 4: Configuración del PC](#paso-4-configuración_del-pc)
    - [Paso 5: Configuración de la Cloud-PT](#paso-5-configuración-de-la-cloud---pt)
    - [Paso 6: Configuración del Server-PT](#paso-6-configuración-del-server---pt)
+   - [Paso 7: Renovar la IP del PC](#paso-7-renovar-la-ip-del-pc)
 4. [Conclusión](#conclusión)
    - [Retos y Problemáticas](#retos-y-problemáticas)
    - [Soluciones](#soluciones)
@@ -31,10 +32,11 @@
 Aquí se describe el contexto del laboratorio y la problemática abordada.
 
 ### Objetivo
-Explicación de los objetivos principales del laboratorio.
+Establecer una red que permita la conexión de distintos dispositivos personales, mediante una minuciosa investigación de los elementos necesarios, tipos de red, tipologías , arquitecturas, servicios, modelos y protocolos, con el fin de brindar un servicio de conexión a Netflix.com.
 
 ### Herramientas
-Listado de herramientas utilizadas para el análisis de redes.
+
+Para efectos del desarrollo del laboratorio, se utilizo el software de **Cisco Packet Tracer**.
 
 ---
 
@@ -143,12 +145,19 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 - Colocar en **Name** el sitio que se va a crear **Netflix.com**.
 - Ingresar la dirección **DNS** del servidor en **Address**.
 - Hacer click en **Add**.
-3. Seleccionar en las pestañas principales **Config** > **Global Settings**
+4. Seleccionar en las pestañas principales **Config** > **Global Settings**
 - Configurar la dirección estática del **Gateway** en **208.67.220.1**.
-- Insertar la dirección estática del **DNS* en **208.67.220.220**.
-4. Hacer click en **FastEthernet0**.
+- Insertar la dirección estática del **DNS** en **208.67.220.220**.
+5. Hacer click en **FastEthernet0**.
 - Ingresar una IP estática de **208.67.220.220**
 - Colocar una subnet mask de **255.255.255.0**
+6. Cerrar la ventana del Server-PT.
+
+### Paso 7: Renovar la IP del PC
+
+1. Ingresar al **PC** > **Desktop** > **Command Prompt**
+2. Digitar ´ipconfig /release´ y ´ipconfig /renew´.
+3. Cerrar **PC**
 
 
 ---
