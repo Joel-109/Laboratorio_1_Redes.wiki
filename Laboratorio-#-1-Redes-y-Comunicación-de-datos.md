@@ -12,6 +12,7 @@
    - [Arquitecturas y Servicios](#arquitecturas-y-servicios)
    - [Protocolos y Modelos](#protocolos-y-modelos)
 3. [Simulación](#simulación)
+   - [Paso 1: Añadir elementos y conexiones](#elementos_y_conexiones)
 4. [Conclusión](#conclusión)
    - [Retos y Problemáticas](#retos-y-problemáticas)
    - [Soluciones](#soluciones)
