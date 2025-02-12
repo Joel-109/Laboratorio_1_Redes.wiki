@@ -42,6 +42,9 @@ Para efectos del desarrollo del laboratorio, se utilizo el software de **Cisco P
 ---
 
 ## ⚙ Metodología
+
+![Descripción](https://github.com/Joel-109/Laboratorio_1_Redes/blob/main/Primer_Laboratorio_Redes.png?raw=true)
+
 ### Elementos de Red
 Elementos principales de la red:
 * **Cable Modem**
