@@ -51,18 +51,91 @@ Esta para proporcionar la conexión de internet desde el proveedor de servicios 
 
 Es nuestro punto principal en la red domestica. Ofrece la conectividad tanto cableada como inalámbrica a los dispositivos en la casa de Anita. Por otro lado también funciona como servidor DHCP para poder asignar las direcciones IP automáticamente
 
+* **Pc0 - Laptop - Smartphone**
+
+Son los dispositivos en la Casa de Anita que se utilizan para acceder a Netflix.com. Estos dispositivos están configurados mediante DHCP para poder obtener una dirección IP automáticamente.
+
+* **Cloud**
+
+Es el componente principal que usamos para poder conectar la red local con el servidor remoto. Representa la red del proveedor de servicios de internet.
+
+* **Servidor de Netflix**
+
+Simula el servidor de Netflix para procesar las solicitudes y entregar el contenido multimedia a los dispositivos en la casa de Anita.
 
 ### Tipos de Red
-Clasificación de redes según su alcance y estructura.
+
+La solución propuesta presenta los siguientes tipos de redes:
+
+* **LAN (Local Area Network)**
+
+Para la red de área local que utilizamos dentro de la casa de Anita para poder conectar todos los dispositivos. Nos va a permitir comunicarnos directamente entre los dispositivos como los PC, laptops y Smartphones que se encuentren en casa.
+
+* **WLAN (Wireless Local Area Network)**
+
+Para la conexión inalámbrica entre la laptop y smartphone (brinda el acceso a internet a estos dispositivos sin necesidad de cables)
+
+* **WAN(Wide Area Network)**
+
+Para nuestra conexión desde el cable módem hacia el servidor de Netflix por medio de la nube. Es una red de área amplia que permite comunicar la red domestica y los servidores externos con internet.
 
 ### Topología de Red
-Análisis de las diferentes configuraciones de red.
+
+Nuestra red esta planificada y configurada como una topología de estrella, donde el router en el dispositivo central al que se conectan todos los dispositivos de la red. Elegimos esta topología por 3 pilares principales:
+
+1. Simplicidad en la configuración --> Hace que la red sea fácil de mantener y arreglar.
+2. Escalabilidad --> Vamos a poder agregar nuevos dispositivos a la red en cualquier momento sin afectar toda la configuración y conexión existente.
+3. Rendimiento --> Cada dispositivo que exista en la red tiene su propio medio de comunicación con el Router (Lo cual hace que no exista gran congestión).
+
+
 
 ### Arquitecturas y Servicios
-Explicación de las arquitecturas de red y los servicios asociados.
+Implementamos los siguientes servicios en la simulación para facilitar la navegación:
+
+* **DNS (Domain Name System)**
+
+Convierte las solicitudes de nombres en direcciones IP, lo cual permite controlar a que servidor se dirige el usuario cuando reciba un nombre de dominio en su navegador. En este caso convierte el nombre de dominio Netflix.com en una dirección IP, para que los dispositivos puedan encontrar y conectarse al servidor de Netflix (Gracias a esto la familia de Anita no va a tener que ingresar una dirección IP directamente para poder ver contenido en Netflix).
+
+* **DHCP (Dynamic Host Configuration Protocol)**
+
+Mediante el protocolo DHCP logramos simplificar la configuración de la red. Gracias a esto podemos asignar automáticamente las direcciones IP a cada dispositivo, con lo cual evitamos conflictos de IP.
 
 ### Protocolos y Modelos
-Descripción de los protocolos de comunicación y modelos de referencia.
+1. Modelo OSI (Open Systems Interconnection)
+
+El modelo OSI divide la comunicación de red en siete capas, cada una con una función específica para facilitar la transmisión de datos.
+
+* Capa 1 - Física
+
+Incluye el cableado, señales inalámbricas, puertos y dispositivos como el cable módem y el router. En este caso, la capa física garantiza que las señales se transmitan desde los dispositivos de la familia hasta el servidor de Netflix a través de la red.
+
+* Capa 2 - Enlace de datos
+
+Gestiona la transmisión de datos entre dos dispositivos conectados directamente. En el router inalámbrico, esta capa asegura que los datos lleguen al dispositivo correcto dentro de la red doméstica.
+
+* Capa 3 - Red
+
+Se encarga del enrutamiento y direccionamiento de paquetes mediante direcciones IP. Nos permite que los paquetes de datos viajen desde la red local hasta el servidor de Netflix en Internet.
+
+* Capa 4 - Transporte
+
+Garantiza una comunicación confiable entre el dispositivo de la familia de Anita y el servidor de Netflix (Se fragmentan los datos en segmentos).
+
+* Capa 5 - Sesión
+
+En este caso, la capa de sesión mantiene la conexión activa mientras el usuario ve contenido en Netflix.
+
+* Capa 6 - Presentación
+
+Transforma los datos enviados por el servidor de Netflix en un formato que los dispositivos de la familia puedan entender y reproducir (Audios y videos).
+
+* Capa 7 - Aplicación
+
+Es la capa más cercana al usuario y maneja la interacción directa con las aplicaciones (Http para que exista una navegación en la web). Básicamente le permite a Anita y su familia enviar solicitudes al servidor de Netflix y recibe las respuestas.
+
+2. Protocolo TCP/IP
+
+Es el conjunto de protocolos estándar para la comunicación en Internet. TCP se encarga de dividir los datos en paquetes y asegurarse de que lleguen correctamente, mientras que IP los enruta a su destino.
 
 ---
 
