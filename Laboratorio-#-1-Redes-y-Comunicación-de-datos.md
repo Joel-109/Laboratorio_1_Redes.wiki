@@ -144,8 +144,8 @@ Es el conjunto de protocolos estándar para la comunicación en Internet. TCP se
 ---
 
 ## 💻 Simulación
-Detalles sobre las simulaciones realizadas y los resultados obtenidos.
 
+![Simulacion](https://www.youtube.com/watch?v=KizL9r-H9Xs)
 ### 🛠 Paso 1: Añadir elementos y conexiones físicas
 
 En esta etapa, se arrastraron los elementos requeridos del Workspace hacia el tablero lógico.
