@@ -19,6 +19,7 @@
    - [Paso 5: Configuración de la Cloud-PT](#paso-5-configuración-de-la-cloud---pt)
    - [Paso 6: Configuración del Server-PT](#paso-6-configuración-del-server---pt)
    - [Paso 7: Renovar la IP del PC](#paso-7-renovar-la-ip-del-pc)
+   - [Paso 8: Medidas de Seguridad en el Wireless Router)(#paso-8-medidas-de-seguridad-wireless-router)
 4. [Conclusión](#conclusión)
    - [Retos y Problemáticas](#retos-y-problemáticas)
    - [Soluciones](#soluciones)
@@ -163,6 +164,7 @@ Luego, se realizaron las siguientes conexiones físicas, mediante el apartado de
 Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-> WRT300N no se describen en este apartado, debido a que tendrán una configuración inálambrica, que se tomará en una sección posterior.
 
 ### Paso 2: Configuración del WRT300N
+
 1. Dirigirse al WRT300N > **GUI** (Guided User Interface)
 2. En la **GUI**, seleccionar la pestaña **Setup** 
 - Verificar que **DHCP Server** este activado, aumentar el máximo número de usuarios a 10.
@@ -236,10 +238,34 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 
 ### Paso 7: Renovar la IP del PC
 
+En este apartado, se renueva la direcciones lógicas del computador, para lograr que se establezca de forma automática la dirección **DNS**, para su correcta conexión al Servidor.
+
 1. Ingresar al **PC** > **Desktop** > **Command Prompt**
 2. Digitar ´ipconfig /release´ y ´ipconfig /renew´.
 3. Cerrar **PC**
 
+### Paso 8: Medidas de Seguridad en el Wireless Router
+
+En esta sección, se intenta quitar configuraciones por defecto que suelen tener los routers, que pueden llegar a terminar en problemas de ciberseguridad, tal como la contraseña predeterminada o el acceso remoto en la **Guided User Interface**. Finalmente, se añadió un filtro de direcciones MAC, que permitirá que solo los usuarios cuya dirección Mac se encuentre en la lista, puedan tener acceso a los beneficios del router inalámbrico.
+
+1. Ingresar a la **GUI**
+- Acceder al **PC** > **Web Browser**
+- Ingresar con username: **admin** y password: **admin**
+- Ingresar la dirección IP del **Wireless Router**, en este caso **192.168.0.1**. 
+2. Cambiar contraseña del Router
+- Dirigirse a **Administration**. En esta sección hay que verificar que el **Remote Managment** este deshabilitado.}
+- Ingresar la nueva contraseña en **Router Password** y rectificarla en **Re-enter-to-confirm**. En este caso se colocó : **lab0rat0ri01**.
+- Hacer click en **save settings**.
+- Ingresar el usuario de nuevo, junto con la nueva contraseña (username: **admin**, password: **lab0rat0ri01**. Luego, oprimir en **continue**.
+3. Permitir el acceso inalámbrico a partir de solo las direcciones **MAC**
+- Dirigirse a la pestaña **Wireless** > **Wireless MAC Filter**.
+- Habilitar la opción de **Access Resolution** y **Permit PCs listed below to access wireless network**.
+- En el tablero lógico, hacer click en el smartpohe o tablet.
+- Dirigirse a **Desktop** > **Command Prompt**.
+- Digitar la instrucción `ipconfig /all`. 
+- Anotar la dirección física de la conexión **Wireless0**.
+- Digitarla en el formato XX:XX:XX:XX:XX:XX en la lista de **MAC Address filter list**, que se encuentra debajo del **Access Resolution** en la **GUI**.
+- Hacer click en **Save settings**
 
 ---
 
