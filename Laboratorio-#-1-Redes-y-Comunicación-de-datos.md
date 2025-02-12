@@ -19,7 +19,7 @@
    - [Paso 5: Configuración de la Cloud-PT](#paso-5-configuración-de-la-cloud---pt)
    - [Paso 6: Configuración del Server-PT](#paso-6-configuración-del-server---pt)
    - [Paso 7: Renovar la IP del PC](#paso-7-renovar-la-ip-del-pc)
-   - [Paso 8: Medidas de Seguridad en el Wireless Router)(#paso-8-medidas-de-seguridad-wireless-router)
+   - [Paso 8: Medidas de Seguridad en el Wireless Router)(#paso-8-medidas-de-seguridad-en-el-wireless-router)
 4. [Conclusión](#conclusión)
    - [Retos y Problemáticas](#retos-y-problemáticas)
    - [Soluciones](#soluciones)
