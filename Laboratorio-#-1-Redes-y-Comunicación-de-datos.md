@@ -42,7 +42,13 @@ Para efectos del desarrollo del laboratorio, se utilizo el software de **Cisco P
 
 ## ⚙ Metodología
 ### Elementos de Red
-Descripción de los componentes fundamentales de una red.
+Elementos principales de la red:
+* Cable Modem
+Esta para proporcionar la conexión de internet desde el proveedor de servicios de internet. Básicamente es el punto que tenemos de entrada de la red domestica  hacia la red externa (Se conecta directamente al router inalámbrico para el tema de la distribución de la conexión a la red local que tenemos)
+
+* Router Inalámbrico (WRT300N)
+ Es nuestro punto principal en la red domestica. Ofrece la conectividad tanto cableada como inalámbrica a los dispositivos en la casa de Anita. Por otro lado también funciona como servidor DHCP para poder asignar las direcciones IP automáticamente
+
 
 ### Tipos de Red
 Clasificación de redes según su alcance y estructura.
