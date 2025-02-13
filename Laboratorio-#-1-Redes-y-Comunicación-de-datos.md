@@ -101,7 +101,7 @@ Convierte las solicitudes de nombres en direcciones IP, lo cual permite controla
 
 * **DHCP (Dynamic Host Configuration Protocol)**
 
-El protocolo DHCP permite brindar direcciones cambiantes IP a distintos dispositivos e información necesaria para conexión con otros dispositivos de red, como la **subnet mask** o el **default gateway** de la red. De este modo, el protocolo se realiza a manera de conversación entre el cliente y servidor, donde el servidor asignará una dirección al cliente, disminuyendo así, la configuración manual de direcciones estáticas por dispositivo[3].
+El protocolo DHCP permite brindar direcciones cambiantes IP a distintos dispositivos e información necesaria para conexión con otros dispositivos de red, como la **subnet mask** o el **default gateway** de la red. De este modo, el protocolo se realiza a manera de conversación entre el cliente y servidor, donde el servidor asignará una dirección al cliente, disminuyendo así, la configuración manual de direcciones estáticas por dispositivo[3]. De este modo, los dispositivos de Anita y su familia tendrán una dirección IP dinámica asignada por el router.
 
 ### Protocolos y Modelos
 1. Modelo OSI (Open Systems Interconnection)
