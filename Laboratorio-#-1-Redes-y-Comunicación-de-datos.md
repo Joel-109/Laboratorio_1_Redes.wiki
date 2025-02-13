@@ -33,7 +33,7 @@
 Aquí se describe el contexto del laboratorio y la problemática abordada.
 
 ### Objetivo
-Establecer una red que permita la conexión de distintos dispositivos personales, mediante una minuciosa investigación de los elementos necesarios, tipos de red, tipologías , arquitecturas, servicios, modelos y protocolos, con el fin de brindar un servicio de conexión a Netflix.com.
+Establecer una red que permita la conexión de distintos dispositivos personales, mediante la indagación y simulación en Cisco Packet Tracer de los elementos necesarios, tipos de red, tipologías , arquitecturas, servicios, modelos y protocolos, con el fin de brindar un servicio de conexión a Netflix.com.
 
 ### Herramientas
 
