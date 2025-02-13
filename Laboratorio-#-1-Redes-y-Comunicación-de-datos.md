@@ -92,7 +92,6 @@ Nuestra red esta planificada y configurada como una topología de estrella, dond
 3. Rendimiento --> Cada dispositivo que exista en la red tiene su propio medio de comunicación con el Router (Lo cual hace que no exista gran congestión).
 
 
-
 ### Arquitecturas y Servicios
 Implementamos los siguientes servicios en la simulación para facilitar la navegación:
 
@@ -102,12 +101,17 @@ Convierte las solicitudes de nombres en direcciones IP, lo cual permite controla
 
 * **DHCP (Dynamic Host Configuration Protocol)**
 
-Mediante el protocolo DHCP logramos simplificar la configuración de la red. Gracias a esto podemos asignar automáticamente las direcciones IP a cada dispositivo, con lo cual evitamos conflictos de IP.
+El protocolo DHCP permite brindar direcciones cambiantes IP a distintos dispositivos e información necesaria para conexión con otros dispositivos de red, como la **subnet mask** o el **default gateway** de la red. De este modo, el protocolo se realiza a manera de conversación entre el cliente y servidor, donde el servidor asignará una dirección al cliente, disminuyendo así, la configuración manual de direcciones estáticas por dispositivo[2].
 
 ### Protocolos y Modelos
 1. Modelo OSI (Open Systems Interconnection)
 
-El modelo OSI divide la comunicación de red en siete capas, cada una con una función específica para facilitar la transmisión de datos.
+El modelo OSI significa **Open Systems Interconection**, que se relaciona con la transferencia de información entre sistemas abiertos. Dicho modelo consta de 7 capas que cumplen con 5 características fundamentales [1]:
+- La creación de una capa es producto de una escala distinta de abstracción.
+- Las capas necesitan tener un rol determinado.
+- Las capas deben ser adaptadas a los protocolos estandarizados a nivel internacional.
+- Deben existir delimitaciones en las capas, que permitan disminuyan la cantidad de comunicación entre las interfaces.
+- La magnitud de capas debe ser capaz de abordar distintas capacidades sin necesidad de volverse extremadamente compleja.
 
 * Capa 1 - Física
 
@@ -217,7 +221,10 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 ### Paso 6: Configuración del Server-PT:
 
 1. Entrar a la pestaña del Servidor y dirigirse a **Services**
-2. Ingresar al apartado de **DHCP**.
+2. Seleccionar **HTTP**
+- Oprimir **edit** en el registro donde aparece **index.html**
+- Generar un código que simule la interfaz de netflix. Luego, guardar y oprimir sí en el cuadro de dialogo.
+3. Ingresar al apartado de **DHCP**.
 - Cambiar el nombre del **Pool Name** a **DHCPpool**
 - Modificar el **Default Gateway** a **208.67.220.220** .
 - Configurar el **DNS Server** con la dirección **208.67.220.220** .
@@ -225,18 +232,18 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 - Colocar una **Subnet Mask** de **255.255.255.0**
 - Ingresar un máximo de usuarios de 10
 - Hacer click en **Add**.
-3. Dirigirse a la sección **DNS**.
+4. Dirigirse a la sección **DNS**.
 - Activar el **DNS Service**.
 - Colocar en **Name** el sitio que se va a crear **Netflix.com**.
 - Ingresar la dirección **DNS** del servidor en **Address**.
 - Hacer click en **Add**.
-4. Seleccionar en las pestañas principales **Config** > **Global Settings**
+5. Seleccionar en las pestañas principales **Config** > **Global Settings**
 - Configurar la dirección estática del **Gateway** en **208.67.220.1**.
 - Insertar la dirección estática del **DNS** en **208.67.220.220**.
-5. Hacer click en **FastEthernet0**.
+6. Hacer click en **FastEthernet0**.
 - Ingresar una IP estática de **208.67.220.220**
 - Colocar una subnet mask de **255.255.255.0**
-6. Cerrar la ventana del Server-PT.
+7. Cerrar la ventana del Server-PT.
 
 ### Paso 7: Renovar la IP del PC
 
@@ -284,4 +291,7 @@ Reflexión final sobre el aprendizaje y los resultados obtenidos.
 ---
 
 ## 📚 Referencias
-Listado de fuentes bibliográficas y recursos utilizados.
+1. Tanenbaum, A. S., & Wetherall, D. J. (2012). Redes de computadoras (5ª ed.). Pearson.
+2. Allied Telesis. (n.d.). DHCP feature overview guide. https://www.alliedtelesis.com/sites/default/files/documents/feature-guides/dhcp_feature_overview_guide.pdf
+3. Boada Artigas, M. (2020, abril 19). Packet Tracer - Creació de una red simple [Video]. YouTube. https://www.youtube.com/watch?v=1LhbvbPcdQE
+4. Flores Hilazaca, C. A. (2019, abril 19). 1125 - CREAR UNA RED SIMPLE CON PACKET TRACER [Video]. YouTube. https://www.youtube.com/watch?v=FA0D6bQjPg4
