@@ -280,13 +280,26 @@ En esta sección, se intenta quitar configuraciones por defecto que suelen tener
 
 ## 🧠 Conclusión
 ### Retos y Problemáticas
-Principales desafíos encontrados durante el laboratorio.
+Durante el desarrollo del primer laboratorio de Redes y comunicación de datos, se nos presentaron algunos desafíos relacionados al diseño y configuración de la red:
+
+* Configurar y asignar correctamente las IP y el servicio DHCP
+* Que se tradujera el dominio de Netflix.com a la dirección IP correspondiente con el tema de DNS.
+* Asegurarnos que la conectividad de los dispositivos estuviera bien configurada para el correcto flujo de los datos.
 
 ### Soluciones
-Soluciones implementadas para superar los desafíos.
+Soluciones implementadas para superar los desafíos:
+
+* Se configuro adecuadamente el servicio de DHCP en los dispositivos necesarios para la asignación automática de direcciones IP, de esta forma no tuvimos que hacerlo manualmente.
+* Mediante comandos como ping logramos probar la conectividad, verificando la quela comunicación entre los dispositivos y el servidor de Netflix funcionaran correctamente.
+* Para verificar el tema del modelo OSI y TCP/IP hicimos la simulación del trafico de red, verificando el proceso correcto.
 
 ### Reflexión
-Reflexión final sobre el aprendizaje y los resultados obtenidos.
+Este laboratorio fue una oportunidad valiosa para aplicar conceptos teóricos a un entorno práctico. Nos permitió:
+
+* Comprender la importancia de los servicios de red como DHCP y DNS para garantizar la conectividad y facilitar la navegación.
+* Fortalecer el conocimiento sobre protocolos y modelos de red, especialmente el modelo OSI y el conjunto de protocolos TCP/IP.
+*Identificar y resolver problemas relacionados con la configuración de red, mejorando nuestras habilidades de solución de problemas y en Cisco Packet Tracer.
+*Aprender a trabajar en equipo y documentar el desarrollo de la solución de manera efectiva.
 
 ---
 
