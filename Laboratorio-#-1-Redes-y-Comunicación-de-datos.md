@@ -97,11 +97,11 @@ Implementamos los siguientes servicios en la simulación para facilitar la naveg
 
 * **DNS (Domain Name System)**
 
-Convierte las solicitudes de nombres en direcciones IP, lo cual permite controlar a que servidor se dirige el usuario cuando reciba un nombre de dominio en su navegador. En este caso convierte el nombre de dominio Netflix.com en una dirección IP, para que los dispositivos puedan encontrar y conectarse al servidor de Netflix (Gracias a esto la familia de Anita no va a tener que ingresar una dirección IP directamente para poder ver contenido en Netflix).
+Convierte las solicitudes de nombres en direcciones IP, lo cual permite controlar a que servidor se dirige el usuario cuando reciba un nombre de dominio en su navegador. En este sentido, la generación del sitio web se relaciona a la pertenencia, pero la generación númerica está vinculada al encontrar el dispositivo físico en la red [2].   En este caso convierte el nombre de dominio Netflix.com en una dirección IP, para que los dispositivos puedan encontrar y conectarse al servidor de Netflix (Gracias a esto la familia de Anita no va a tener que ingresar una dirección IP directamente para poder ver contenido en Netflix).
 
 * **DHCP (Dynamic Host Configuration Protocol)**
 
-El protocolo DHCP permite brindar direcciones cambiantes IP a distintos dispositivos e información necesaria para conexión con otros dispositivos de red, como la **subnet mask** o el **default gateway** de la red. De este modo, el protocolo se realiza a manera de conversación entre el cliente y servidor, donde el servidor asignará una dirección al cliente, disminuyendo así, la configuración manual de direcciones estáticas por dispositivo[2].
+El protocolo DHCP permite brindar direcciones cambiantes IP a distintos dispositivos e información necesaria para conexión con otros dispositivos de red, como la **subnet mask** o el **default gateway** de la red. De este modo, el protocolo se realiza a manera de conversación entre el cliente y servidor, donde el servidor asignará una dirección al cliente, disminuyendo así, la configuración manual de direcciones estáticas por dispositivo[3].
 
 ### Protocolos y Modelos
 1. Modelo OSI (Open Systems Interconnection)
@@ -292,6 +292,7 @@ Reflexión final sobre el aprendizaje y los resultados obtenidos.
 
 ## 📚 Referencias
 1. Tanenbaum, A. S., & Wetherall, D. J. (2012). Redes de computadoras (5ª ed.). Pearson.
-2. Allied Telesis. (n.d.). DHCP feature overview guide. https://www.alliedtelesis.com/sites/default/files/documents/feature-guides/dhcp_feature_overview_guide.pdf
-3. Boada Artigas, M. (2020, abril 19). Packet Tracer - Creació de una red simple [Video]. YouTube. https://www.youtube.com/watch?v=1LhbvbPcdQE
-4. Flores Hilazaca, C. A. (2019, abril 19). 1125 - CREAR UNA RED SIMPLE CON PACKET TRACER [Video]. YouTube. https://www.youtube.com/watch?v=FA0D6bQjPg4
+2. Cisco. (n.d.). Domain Name System (DNS) Overview. https://www.cisco.com/c/es_mx/support/docs/ip/domain-name-system-dns/12683-dns-descript.pdf
+3. Allied Telesis. (n.d.). DHCP feature overview guide. https://www.alliedtelesis.com/sites/default/files/documents/feature-guides/dhcp_feature_overview_guide.pdf
+4. Boada Artigas, M. (2020, abril 19). Packet Tracer - Creació de una red simple [Video]. YouTube. https://www.youtube.com/watch?v=1LhbvbPcdQE
+5. Flores Hilazaca, C. A. (2019, abril 19). 1125 - CREAR UNA RED SIMPLE CON PACKET TRACER [Video]. YouTube. https://www.youtube.com/watch?v=FA0D6bQjPg4
