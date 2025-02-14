@@ -44,7 +44,7 @@ Para efectos del desarrollo del laboratorio, se utilizo el software de **Cisco P
 
 ## ⚙ Metodología
 
-![Descripción](https://github.com/Joel-109/Laboratorio_1_Redes/blob/main/Lab1_Redes.png?raw=true)
+![Red Establecida](https://github.com/Joel-109/Laboratorio_1_Redes/blob/main/Lab1_Redes.png?raw=true)
 
 ### Elementos de Red
 Elementos principales de la red:
@@ -174,6 +174,8 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 
 ### Paso 2: Configuración del WRT300N
 
+![Configuración Router](https://github.com/Joel-109/Laboratorio_1_Redes/blob/main/Imagen_GUI.png?raw=true)
+
 1. Dirigirse al WRT300N > **GUI** (Guided User Interface)
 2. En la **GUI**, seleccionar la pestaña **Setup** 
 - Verificar que **DHCP Server** este activado, aumentar el máximo número de usuarios a 10.
@@ -186,6 +188,8 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 
 
 ### Paso 3: Configuración de la Laptop
+
+![Configuración Laptop](https://github.com/Joel-109/Laboratorio_1_Redes/blob/main/Imagen_Laptop.png?raw=true)
 
 1. Hacer click en la Laptop 
 2. Ingresar al apartado de **Physical**
@@ -214,6 +218,8 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 
 ### Paso 5: Configuración de la Cloud-PT
 
+![Configuración Cloud](https://github.com/Joel-109/Laboratorio_1_Redes/blob/main/Cloud_Pt.png?raw=true)
+
 1. Ingresar a la sección propia del Cloud-PT.
 - La pestaña **Physical** está por defecto, verificar que este encendido el dispositivo en la ventana física del apartado.
 2. Dirigirse a **Config** 
@@ -222,6 +228,8 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 3. Cerrar la pestaña del Cloud-PT.
 
 ### Paso 6: Configuración del Server-PT:
+
+![Configuración Servidor](https://github.com/Joel-109/Laboratorio_1_Redes/blob/main/Imagen_Servidor.png?raw=true)
 
 1. Entrar a la pestaña del Servidor y dirigirse a **Services**
 2. Seleccionar **HTTP**
@@ -257,6 +265,8 @@ En este apartado, se renueva la direcciones lógicas del computador, para lograr
 3. Cerrar **PC**
 
 ### Paso 8: Medidas de Seguridad en el Wireless Router [7]
+
+![Configuración Servidor](https://github.com/Joel-109/Laboratorio_1_Redes/blob/main/Seguridad_GUI.png?raw=true)
 
 En esta sección, se intenta quitar configuraciones por defecto que suelen tener los routers, que pueden llegar a terminar en problemas de ciberseguridad, tal como la contraseña predeterminada o el acceso remoto en la **Guided User Interface**. Finalmente, se añadió un filtro de direcciones MAC, que permitirá que solo los usuarios cuya dirección Mac se encuentre en la lista, puedan tener acceso a los beneficios del router inalámbrico . 
 
