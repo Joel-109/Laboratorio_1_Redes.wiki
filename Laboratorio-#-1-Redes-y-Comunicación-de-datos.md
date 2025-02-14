@@ -1,5 +1,7 @@
 # Laboratorio Redes y Comunicación de Datos
-
+#Integrantes:
+- Joel Felipe Alba Acosta
+- Anthony Nope
 ## 📋 Tabla de Contenido
 1. [Introducción](#introducción)
    - [Contexto/Problemática](#contexto-problemática)
