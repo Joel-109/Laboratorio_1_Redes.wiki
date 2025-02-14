@@ -1,7 +1,7 @@
 # Laboratorio Redes y Comunicación de Datos
-## Integrantes:
-- Joel Felipe Alba Acosta
-- Anthony Nope
+## Integrantes y Roles:
+- Joel Felipe Alba Acosta (Experto en Seguridad de Red, Líder)
+- Anthony Nope (Diseñador de Red)
 ## 📋 Tabla de Contenido
 1. [Introducción](#introducción)
    - [Contexto/Problemática](#contexto-problemática)
