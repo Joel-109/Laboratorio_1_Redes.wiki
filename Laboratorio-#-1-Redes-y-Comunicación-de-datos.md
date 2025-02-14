@@ -291,13 +291,13 @@ Soluciones implementadas para superar los desafíos:
 
 * Se configuro adecuadamente el servicio de DHCP en los dispositivos necesarios para la asignación automática de direcciones IP, de esta forma no tuvimos que hacerlo manualmente.
 * Mediante comandos como ping logramos probar la conectividad, verificando la quela comunicación entre los dispositivos y el servidor de Netflix funcionaran correctamente.
-* Para verificar el tema del modelo OSI y TCP/IP hicimos la simulación del trafico de red, verificando el proceso correcto.
+* Se renovaron las direcciones de los nodos terminales, para que presentaran los datos actualizados.
 
 ### Reflexión
-Este laboratorio fue una oportunidad valiosa para aplicar conceptos teóricos a un entorno práctico. Nos permitió:
+Este laboratorio fue una oportunidad valiosa para aplicar conceptos teóricos a un entorno práctico, permitiendo:
 
 * Comprender la importancia de los servicios de red como DHCP y DNS para garantizar la conectividad y facilitar la navegación.
-* Fortalecer el conocimiento sobre protocolos y modelos de red, especialmente el modelo OSI y el conjunto de protocolos TCP/IP.
+* Aplicar medidas preventivas de ciberseguridad, que mitigen la exposición a ataques cibernéticos.
 *Identificar y resolver problemas relacionados con la configuración de red, mejorando nuestras habilidades de solución de problemas y en Cisco Packet Tracer.
 *Aprender a trabajar en equipo y documentar el desarrollo de la solución de manera efectiva.
 
