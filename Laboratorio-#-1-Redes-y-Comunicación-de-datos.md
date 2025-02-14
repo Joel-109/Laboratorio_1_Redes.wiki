@@ -1,5 +1,5 @@
 # Laboratorio Redes y Comunicación de Datos
-# Integrantes:
+## Integrantes:
 - Joel Felipe Alba Acosta
 - Anthony Nope
 ## 📋 Tabla de Contenido
