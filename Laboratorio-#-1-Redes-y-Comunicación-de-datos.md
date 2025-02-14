@@ -174,7 +174,7 @@ Es importante aclarar, que las conexiones con Smartphone <-> WRT300N y Laptop <-
 
 ### Paso 2: Configuración del WRT300N
 
-![Configuración Router](https://github.com/Joel-109/Laboratorio_1_Redes/blob/main/Imagen_GUI.png?raw=true)
+![Configuración Router](https://github.com/Joel-109/Laboratorio_1_Redes/blob/main/Imagen_GUI.png?raw=true=300x200)
 
 1. Dirigirse al WRT300N > **GUI** (Guided User Interface)
 2. En la **GUI**, seleccionar la pestaña **Setup** 
