@@ -30,7 +30,8 @@
 
 ## 📌 Introducción
 ### Contexto/Problemática
-Aquí se describe el contexto del laboratorio y la problemática abordada.
+
+Se encuentra el personaje de Anita, que junto a su familia desean conectarse al sitio web de Netflix.com, por medio de distintos dispositivos personales, como lo son computadores y celulares. En este sentido, se necesita una red que permita el acceso de dicho servicio.
 
 ### Objetivo
 Establecer una red que permita la conexión de distintos dispositivos personales, mediante la indagación y simulación en Cisco Packet Tracer de los elementos necesarios, tipos de red, tipologías , arquitecturas, servicios, modelos y protocolos, con el fin de brindar un servicio de conexión a Netflix.com.
@@ -149,6 +150,8 @@ Es el conjunto de protocolos estándar para la comunicación en Internet. TCP se
 
 ## 💻 Simulación
 
+En lo referente a la simulación, se llevaron a cabo distintos pasos, desde las conexiones en el tablero lógico del Cisco Packet Tracer, como la configuración individual de cada elemento de la red e incluso configuraciones que brindarán una mayor protección contra ataques cibernéticos. De este modo, a continuación se explica detalladamente el paso a paso de la creación de la red [4][5][6].
+
 ### 🛠 Paso 1: Añadir elementos y conexiones físicas
 
 En esta etapa, se arrastraron los elementos requeridos del Workspace hacia el tablero lógico.
@@ -253,9 +256,9 @@ En este apartado, se renueva la direcciones lógicas del computador, para lograr
 2. Digitar ´ipconfig /release´ y ´ipconfig /renew´.
 3. Cerrar **PC**
 
-### Paso 8: Medidas de Seguridad en el Wireless Router
+### Paso 8: Medidas de Seguridad en el Wireless Router [7]
 
-En esta sección, se intenta quitar configuraciones por defecto que suelen tener los routers, que pueden llegar a terminar en problemas de ciberseguridad, tal como la contraseña predeterminada o el acceso remoto en la **Guided User Interface**. Finalmente, se añadió un filtro de direcciones MAC, que permitirá que solo los usuarios cuya dirección Mac se encuentre en la lista, puedan tener acceso a los beneficios del router inalámbrico.
+En esta sección, se intenta quitar configuraciones por defecto que suelen tener los routers, que pueden llegar a terminar en problemas de ciberseguridad, tal como la contraseña predeterminada o el acceso remoto en la **Guided User Interface**. Finalmente, se añadió un filtro de direcciones MAC, que permitirá que solo los usuarios cuya dirección Mac se encuentre en la lista, puedan tener acceso a los beneficios del router inalámbrico . 
 
 1. Ingresar a la **GUI**
 - Acceder al **PC** > **Web Browser**
@@ -307,5 +310,7 @@ Este laboratorio fue una oportunidad valiosa para aplicar conceptos teóricos a 
 1. Tanenbaum, A. S., & Wetherall, D. J. (2012). Redes de computadoras (5ª ed.). Pearson.
 2. Cisco. (n.d.). Domain Name System (DNS) Overview. https://www.cisco.com/c/es_mx/support/docs/ip/domain-name-system-dns/12683-dns-descript.pdf
 3. Allied Telesis. (n.d.). DHCP feature overview guide. https://www.alliedtelesis.com/sites/default/files/documents/feature-guides/dhcp_feature_overview_guide.pdf
-4. Boada Artigas, M. (2020, abril 19). Packet Tracer - Creació de una red simple [Video]. YouTube. https://www.youtube.com/watch?v=1LhbvbPcdQE
-5. Flores Hilazaca, C. A. (2019, abril 19). 1125 - CREAR UNA RED SIMPLE CON PACKET TRACER [Video]. YouTube. https://www.youtube.com/watch?v=FA0D6bQjPg4
+4. Cisco (n.d.). Create a Simple Network. https://www.netacad.com/launch?id=ec0847b7-e6fc-4597-bc31-38ddd6b07a2f&tab=curriculum&view=e5513c71-2ff1-5010-a76c-06dc56d5ede6
+5. Boada Artigas, M. (2020, abril 19). Packet Tracer - Creación de una red simple [Video]. YouTube. https://www.youtube.com/watch?v=1LhbvbPcdQE
+6. Flores Hilazaca, C. A. (2019, abril 19). 1125 - CREAR UNA RED SIMPLE CON PACKET TRACER [Video]. YouTube. https://www.youtube.com/watch?v=FA0D6bQjPg4
+7. Cisco (2022). Packet Tracer - Configure Wireless Security. https://www.netacad.com/launch?id=fbde9f0a-4c38-4bf9-a0bf-22d0f902f3fd&tab=curriculum&view=cf44f77e-f731-5f1d-b419-c507647623d8
